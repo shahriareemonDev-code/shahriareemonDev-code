@@ -57,16 +57,15 @@ Passionate Frontend Developer who loves building modern, clean and responsive we
 <!-- ================= SNAKE ================= -->
 ## 🐍 Contribution Snake
 
-<p align="center">
+[<p align="center">
   <img src="https://raw.githubusercontent.com/shariareemonDev-code/shariareemonDev-code/output/github-contribution-grid-snake.svg" />
-</p>
+</p>](https://raw.githubusercontent.com/shariareemonDev-code/shariareemonDev-code/output/github-contribution-grid-snake.svg)
 
 
 ---
 
 ## 🌐 Connect with Me
 - 📧 Email: shariareemon2580@gmail.com
-- 💼 Vercel:(https://vercel.com/shahriareemon2580-4938s-projects)
-
+- 💼 Vercel: https://vercel.com/shahriareemon2580-4938s-projects
 ----
 **Made with ❤️ in Bangladesh**
